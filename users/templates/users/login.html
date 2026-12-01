@@ -1,5 +1,38 @@
-<form method="post">
-    {% csrf_token %}
-    {{form.as_p}}
-    <button type="submit">Login</button>
-</form>
+{% extends 'foodApp/base.html'%}
+{% load static %}
+{%block body %}
+
+<div class="login-container">
+    <div>
+        <h1>Login</h1>
+    </div>
+    <div>
+        <form  method="post" class="login-form-container">
+        {% csrf_token %}
+        {%if form.non_field_errors%}
+        <div class="errors-container">
+            {%for error in form.non_field_errors%}
+                <p>{{error}}</p>
+            {%endfor%}
+        </div>
+        {%endif%}
+        <label for="" class="login-form-label">Username</label>
+        <div class="form-field-container">
+            {{form.username}}
+        </div>
+        <label for="" class="login-form-label">Password</label>
+        <div class="form-field-container">
+            {{form.password}}
+        </div>
+
+        <button type="submit"class='login-btn'>Login</button>
+    </form>
+
+    </div>
+    
+</div>
+    
+
+
+
+{%endblock%}

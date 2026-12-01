@@ -21,11 +21,13 @@
         <div class="product-details-price product-price">
             R{{item.item_price}}
         </div>
+        {% if item.user_name == request.user%}
         <div class="btn-container">
             <a href="{% url 'foodApp:edit' item.id %}" class="btn-details edit-btn">Edit</a>
             <a href="{% url 'foodApp:delete' item.id %}" class="btn-details del-btn ">Delete</a>
 
         </div>
+        {% endif%}
 
     </div>
 </div>

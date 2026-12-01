@@ -340,3 +340,73 @@ a{
 
     
 }
+
+/* login page styling */
+.login-container{
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+  
+    
+}
+.login-form-container{
+     border: solid 1px #4A943E ;
+     padding: 2rem;
+     display: flex;
+     flex-direction: column;
+     gap: 1rem;
+     border-radius: 4px;
+     box-shadow: 0 4px 8px rgba(0,0,0, 0.2);
+     max-width: 450px;
+}
+
+.form-field-container{
+    border: solid 1px #4A943E ;
+    border-radius: 1rem;
+    padding: 5px;
+}
+
+
+.login-btn{
+      padding: 0.3rem 1.5rem;
+    background: #4A943E;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color:white;
+    box-shadow: 0 2px 4px rgba(0,0,0, 0.4);
+    transition: all ease 0.3s;
+    display: block;
+    margin-top: 0.5rem;
+    text-align: center;
+
+}
+.errors-container{
+    background-color: #EA4335;
+    color: #f5f5f5;
+}
+
+/* register form */
+
+.register-container{
+     min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.register-form-container{
+     border: solid 1px #4A943E ;
+     padding: 2rem;
+     display: flex;
+     flex-direction: column;
+     gap: 1rem;
+     border-radius: 4px;
+     box-shadow: 0 4px 8px rgba(0,0,0, 0.2);
+     max-width: 450px;
+}

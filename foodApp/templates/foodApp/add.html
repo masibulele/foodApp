@@ -3,13 +3,33 @@
 
 
 {% block body %}
-<form action="" class="add-item-form" method="post">
+<div class="register-container">
+    <h1>Add item</h1>
+    <form  method="post" class="register-form-container">
     {% csrf_token %}
-    {{form}}
-    <button type="submit" class="btn-details submit-btn">
-        Add item
+    {%if form.non_field_errors%}
+        <div class="errors-container">
+            {%for error in form.non_field_errors%}
+                <p>{{error}}</p>
+            {%endfor%}
+        </div>
+        {%endif%}
+    {%for field in form %}
+    <div class="field-container">
+        <label for="" class="login-form-label">{{field.label}}</label>
+        <div class="field-wrapper form-field-container">
+            {{field}}
+        </div>
+    </div>
+    {%endfor%}
+
+   
+    <button type="submit" class="login-btn">
+        Add
     </button>
 </form>
+
+</div>
 
 
 {%endblock%}
